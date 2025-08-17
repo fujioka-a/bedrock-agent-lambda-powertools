@@ -19,6 +19,14 @@
 
 ## デプロイ
 
+パラメータ指定として、プロジェクト直下に.env.dev ファイルを作成し、以下のように指定してください。
+
+```bash
+GOOGLE_BOOKS_API_KEY=VALUE..............
+LOG_LEVEL=ERROR
+NODE_ENV=dev
+```
+
 このリポジトリをクローンした後、AWS CDKを使用してサンプルをデプロイできます。デプロイ環境に指定はありませんが、ハンズオン目的であれば、AWSコンソールからCloudShellでのデプロイをお勧めします。
 
 ```bash
@@ -28,10 +36,10 @@ npm ci
 npx cdk bootstrap --region=us-west-2
 
 # Claudeモデルを使用する場合
-npx cdk deploy -- --context modelId=anthropic.claude-3-7-sonnet-20250219-v1:0 --region us-west-2
+npx cdk deploy --context modelId=anthropic.claude-3-7-sonnet-20250219-v1:0 --context region=us-west-2
 
 # Nova Proモデルを使用する場合
-npx cdk deploy -- --context modelId=amazon.nova-pro-v1:0 --region us-west-2
+npx cdk deploy --context modelId=amazon.nova-pro-v1:0 --context region=us-west-2
 ```
 
 ## 動作確認
