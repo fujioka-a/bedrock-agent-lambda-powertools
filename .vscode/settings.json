@@ -1,0 +1,10 @@
+{
+    "editor.defaultFormatter": "biome",
+    "editor.formatOnSave": true,
+    "cSpell.words": [
+        "powertools"
+    ],
+    "[typescript]": {
+        "editor.defaultFormatter": "biomejs.biome"
+    }
+}
